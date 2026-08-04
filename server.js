@@ -1,0 +1,25 @@
+import express from "express";
+import cors from "cors";
+import helmet from "helmet";
+import dotenv from "dotenv";
+
+// Load variables from the .env file into process.env
+dotenv.config();
+
+const app = express();
+const PORT = process.env.PORT || 5000;
+
+// ---- Middleware (runs on every request, in order) ----
+app.use(helmet());          // sets secure HTTP headers
+app.use(cors());            // lets your React frontend call this API
+app.use(express.json());    // parses incoming JSON request bodies
+
+// ---- A test route ----
+app.get("/", (req, res) => {
+  res.json({ message: "RollbackHQ API is running 🚀" });
+});
+
+// ---- Start the server ----
+app.listen(PORT, () => {
+  console.log(`Server running on http://localhost:${PORT}`);
+});
