@@ -3,6 +3,7 @@ import express from "express";
 import cors from "cors";
 import helmet from "helmet";
 import dotenv from "dotenv";
+import authRoutes from "./routes/authRoutes.js";
 
 // Load variables from the .env file into process.env
 dotenv.config(); connectDB();
@@ -15,6 +16,7 @@ const PORT = process.env.PORT || 5000;
 app.use(helmet());          // sets secure HTTP headers
 app.use(cors());            // lets your React frontend call this API
 app.use(express.json());    // parses incoming JSON request bodies
+app.use("/api/auth", authRoutes);
 
 // ---- A test route ----
 app.get("/", (req, res) => {
