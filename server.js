@@ -1,10 +1,12 @@
+import connectDB from "./config/db.js";
 import express from "express";
 import cors from "cors";
 import helmet from "helmet";
 import dotenv from "dotenv";
 
 // Load variables from the .env file into process.env
-dotenv.config();
+dotenv.config(); connectDB();
+
 
 const app = express();
 const PORT = process.env.PORT || 5000;
