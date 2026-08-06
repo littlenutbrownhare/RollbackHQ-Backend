@@ -1,6 +1,6 @@
 import express from "express";
-import { getRecords, createRecord, softDeleteRecord } from "../controllers/recordController.js";
 import { protect } from "../middleware/authMiddleware.js";
+import { getRecords, createRecord, softDeleteRecord, getRecordSnapshots, rollbackRecord } from "../controllers/recordController.js";
 
 const router = express.Router();
 
@@ -8,5 +8,7 @@ const router = express.Router();
 router.get("/", protect, getRecords);
 router.post("/", protect, createRecord);
 router.delete("/:id", protect, softDeleteRecord);
+router.get("/:id/snapshots", protect, getRecordSnapshots);
+router.post("/:id/rollback", protect, rollbackRecord);
 
 export default router;

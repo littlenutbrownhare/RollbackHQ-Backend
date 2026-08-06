@@ -6,6 +6,8 @@ import dotenv from "dotenv";
 import authRoutes from "./routes/authRoutes.js";
 import recordRoutes from "./routes/recordRoutes.js";
 import changeRoutes from "./routes/changeRoutes.js";
+import settingsRoutes from "./routes/settingsRoutes.js";
+import analyticsRoutes from "./routes/analyticsRoutes.js";
 
 // Load variables from the .env file into process.env
 dotenv.config(); connectDB();
@@ -21,6 +23,8 @@ app.use(express.json());    // parses incoming JSON request bodies
 app.use("/api/auth", authRoutes);
 app.use("/api/records", recordRoutes);
 app.use("/api/changes", changeRoutes);
+app.use("/api/settings", settingsRoutes);
+app.use("/api/analytics", analyticsRoutes);
 
 // ---- A test route ----
 app.get("/", (req, res) => {
