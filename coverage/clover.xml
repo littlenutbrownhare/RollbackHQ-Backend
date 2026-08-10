@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1786359580717" clover="3.2.0">
+  <project timestamp="1786359580717" name="All files">
+    <metrics statements="10" coveredstatements="10" conditionals="8" coveredconditionals="8" methods="3" coveredmethods="3" elements="21" coveredelements="21" complexity="0" loc="10" ncloc="10" packages="1" files="2" classes="2"/>
+    <file name="generateToken.js" path="/Users/fayehidalgo/Uplift/projects/rollbackhq-backend/rollbackhq-api/utils/generateToken.js">
+      <metrics statements="2" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <line num="4" count="1" type="stmt"/>
+      <line num="5" count="2" type="stmt"/>
+    </file>
+    <file name="ruleEngine.js" path="/Users/fayehidalgo/Uplift/projects/rollbackhq-backend/rollbackhq-api/utils/ruleEngine.js">
+      <metrics statements="8" coveredstatements="8" conditionals="8" coveredconditionals="8" methods="2" coveredmethods="2"/>
+      <line num="5" count="1" type="stmt"/>
+      <line num="6" count="8" type="cond" truecount="4" falsecount="0"/>
+      <line num="7" count="7" type="stmt"/>
+      <line num="11" count="1" type="stmt"/>
+      <line num="12" count="4" type="stmt"/>
+      <line num="14" count="4" type="cond" truecount="4" falsecount="0"/>
+      <line num="15" count="2" type="stmt"/>
+      <line num="20" count="2" type="stmt"/>
+    </file>
+  </project>
+</coverage>
