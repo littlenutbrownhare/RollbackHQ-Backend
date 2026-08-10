@@ -8,6 +8,8 @@ import recordRoutes from "./routes/recordRoutes.js";
 import changeRoutes from "./routes/changeRoutes.js";
 import settingsRoutes from "./routes/settingsRoutes.js";
 import analyticsRoutes from "./routes/analyticsRoutes.js";
+import swaggerUi from "swagger-ui-express";
+import swaggerSpec from "./config/swagger.js";
 
 // Load variables from the .env file into process.env
 dotenv.config(); connectDB();
@@ -25,6 +27,7 @@ app.use("/api/records", recordRoutes);
 app.use("/api/changes", changeRoutes);
 app.use("/api/settings", settingsRoutes);
 app.use("/api/analytics", analyticsRoutes);
+app.use("/api-docs", swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 
 // ---- A test route ----
 app.get("/", (req, res) => {
